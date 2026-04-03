@@ -1,0 +1,8 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "MNb061ZrezdT5gR3BwUJX"
+uri = "file://artifacts/morable/assets/images/icon.png"
+type = "image"
+title = "morable app icon"

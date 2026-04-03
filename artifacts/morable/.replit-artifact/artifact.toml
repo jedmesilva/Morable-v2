@@ -1,0 +1,27 @@
+kind = "mobile"
+previewPath = "/"
+title = "Morable"
+version = "1.0.0"
+id = "artifacts/morable"
+router = "expo-domain"
+
+[[integratedSkills]]
+name = "expo"
+version = "1.0.0"
+
+[[services]]
+ensurePreviewReachable = "/status"
+name = "expo"
+paths = [ "/" ]
+localPort = 24265
+
+[services.development]
+run = "pnpm --filter @workspace/morable run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/morable", "run", "build" ]
+run = [ "pnpm", "--filter", "@workspace/morable", "run", "serve" ]
+
+[services.env]
+PORT = "24265"
+BASE_PATH = "/"
